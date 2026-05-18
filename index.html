@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Virat Kohli Portfolio | Cricket Legend</title>
+
+  <meta name="description" content="Virat Kohli portfolio website with biography, stats, achievements, gallery, and modern UI design. Fully SEO optimized cricket portfolio website." />
+
+  <meta name="keywords" content="Virat Kohli, Virat Kohli Portfolio, Cricket Legend, Indian Cricketer, Virat Kohli Stats" />
+
+  <meta name="author" content="Ahsan" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #050505;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 8%;
+      background: rgba(0,0,0,0.7);
+      backdrop-filter: blur(10px);
+      z-index: 1000;
+      border-bottom: 1px solid #222;
+    }
+
+    header h1 {
+      color: #ff2c2c;
+      font-size: 32px;
+      font-weight: 800;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 30px;
+      transition: 0.3s;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #ff2c2c;
+    }
+
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)), url('https://wallpapercave.com/wp/wp6952218.jpg');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero-content h2 {
+      font-size: 80px;
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    .hero-content h2 span {
+      color: #ff2c2c;
+    }
+
+    .hero-content p {
+      max-width: 800px;
+      margin: 25px auto;
+      color: #ccc;
+      font-size: 20px;
+      line-height: 1.8;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 40px;
+      background: #ff2c2c;
+      color: white;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+      margin-top: 15px;
+    }
+
+    .btn:hover {
+      background: white;
+      color: black;
+      transform: translateY(-5px);
+    }
+
+    section {
+      padding: 100px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 50px;
+      margin-bottom: 60px;
+      color: #ff2c2c;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 60px;
+      align-items: center;
+    }
+
+    .about img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 0 30px rgba(255,44,44,0.3);
+    }
+
+    .about-text p {
+      color: #ccc;
+      line-height: 2;
+      font-size: 18px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .stat-box {
+      background: #111;
+      padding: 40px;
+      border-radius: 20px;
+      text-align: center;
+      border: 1px solid #222;
+      transition: 0.3s;
+    }
+
+    .stat-box:hover {
+      transform: translateY(-10px);
+      border-color: #ff2c2c;
+    }
+
+    .stat-box h3 {
+      font-size: 50px;
+      color: #ff2c2c;
+    }
+
+    .stat-box p {
+      margin-top: 15px;
+      color: #ccc;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+      border-radius: 20px;
+      transition: 0.4s;
+      border: 2px solid #111;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      border-color: #ff2c2c;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #222;
+      color: #888;
+    }
+
+    @media(max-width: 768px) {
+      .hero-content h2 {
+        font-size: 45px;
+      }
+
+      nav {
+        display: none;
+      }
+
+      .section-title {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Virat Kohli</h1>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#stats">Stats</a>
+      <a href="#gallery">Gallery</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>KING OF <span>CRICKET</span></h2>
+
+      <p>
+        Virat Kohli is one of the greatest batsmen in cricket history known for passion, fitness, consistency, and record-breaking performances.
+      </p>
+
+      <a href="#about" class="btn">Explore Portfolio</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About Virat Kohli</h2>
+
+    <div class="about">
+      <img src="https://i.pinimg.com/736x/c7/ba/85/c7ba85fd54ef1a44fc2f4be306e56df8.jpg" alt="Virat Kohli Image">
+
+      <div class="about-text">
+        <p>
+          Virat Kohli is an Indian international cricketer and former captain of the Indian national team. He is regarded as one of the best batsmen in the world. His aggressive mindset, leadership, and unmatched batting skills have inspired millions globally.
+        </p>
+
+        <br>
+
+        <p>
+          From winning the ICC U19 World Cup in 2008 to becoming one of the biggest cricket icons globally, Virat Kohli's journey is legendary.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="stats">
+    <h2 class="section-title">Career Stats</h2>
+
+    <div class="stats">
+      <div class="stat-box">
+        <h3>26K+</h3>
+        <p>International Runs</p>
+      </div>
+
+      <div class="stat-box">
+        <h3>80+</h3>
+        <p>Centuries</p>
+      </div>
+
+      <div class="stat-box">
+        <h3>300M+</h3>
+        <p>Global Fans</p>
+      </div>
+
+      <div class="stat-box">
+        <h3>10+</h3>
+        <p>ICC Awards</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2 class="section-title">Virat Gallery</h2>
+
+    <div class="gallery">
+      <img src="https://i.pinimg.com/736x/f0/22/95/f02295bcf9850684a5fee23dbc485382.jpg" alt="Virat Kohli Photo 1">
+
+      <img src="https://i.pinimg.com/736x/d2/7f/bb/d27fbb9b971e1ceb50d00894727bb6ba.jpg" alt="Virat Kohli Photo 2">
+
+      <img src="https://i.pinimg.com/736x/06/d3/76/06d376822ef05b624677cc5c1f438550.jpg" alt="Virat Kohli Photo 3">
+
+      <img src="https://i.pinimg.com/736x/ee/d1/b4/eed1b45166f50d00fe1d7d6925d972d1.jpg" alt="Virat Kohli Photo 4">
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Virat Kohli Portfolio Website | Modern UI & Full SEO</p>
+  </footer>
+
+</body>
+</html>
